@@ -1,0 +1,7 @@
+*.log
+*.obj
+*.a
+*.lib
+*.o
+build/
+.vscode/
